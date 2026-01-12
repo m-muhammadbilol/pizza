@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pizza Shop || Muhammadbilol</title>
+    <link rel="stylesheet" href="./css/output.css" />
+  </head>
+  <body class="bg-[#351408]">
+    <!-- header -->
+    <header class="mr-auto ml-auto m-0 p-0 max-w-[1253px]">
+      <nav class="flex items-center justify-between p-[27px]">
+        <div>
+          <img src="./img/pizzashop.svg" alt="" />
+        </div>
+        <!-- menu -->
+        <li
+          class="list-none text-[#A3A3A3] flex hidden sm:flex items-center justify-center md:gap-[80px] gap-[40px]"
+        >
+          <ul class="hover:text-[#FF6432] duration-[0.4s]">
+            <a href="#">Home</a>
+          </ul>
+          <ul class="hover:text-[#FF6432] duration-[0.4s]">
+            <a href="#">Menu</a>
+          </ul>
+          <ul class="hover:text-[#FF6432] duration-[0.4s]">
+            <a href="#">Events</a>
+          </ul>
+          <ul class="hover:text-[#FF6432] duration-[0.4s]">
+            <a href="#">About us</a>
+          </ul>
+        </li>
+        <div class="flex items-center gap-[5px]">
+          <div class="hidden lg:flex items-center justify-center- pr-[10px]">
+            <a
+              href="#"
+              class="pl-[40px] pr-[40px] text-[#FFFFFF] bg-[#FE9C1C] pt-[8px] rounded-[20px] pb-[8px]"
+              >Log in</a
+            >
+          </div>
+
+          <img src="./img/Rectangle 3.svg" alt="" />
+          <div class="relative right-[31px]">
+            <img src="./img/Group 3.svg" alt="img" />
+          </div>
+          <!-- burgerMenu -->
+          <svg
+            id="openMenu"
+            class="sm:hidden text-[#FF612E]"
+            width="25"
+            height="25"
+            viewBox="0 0 15 15"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M1.5 3C1.22386 3 1 3.22386 1 3.5C1 3.77614 1.22386 4 1.5 4H13.5C13.7761 4 14 3.77614 14 3.5C14 3.22386 13.7761 3 13.5 3H1.5ZM1 7.5C1 7.22386 1.22386 7 1.5 7H13.5C13.7761 7 14 7.22386 14 7.5C14 7.77614 13.7761 8 13.5 8H1.5C1.22386 8 1 7.77614 1 7.5ZM1 11.5C1 11.2239 1.22386 11 1.5 11H13.5C13.7761 11 14 11.2239 14 11.5C14 11.7761 13.7761 12 13.5 12H1.5C1.22386 12 1 11.7761 1 11.5Z"
+              fill="currentColor"
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+            ></path>
+          </svg>
+        </div>
+        <!-- menuBurger -->
+        <div
+          class="fixed right-0 top-0 h-[200px] w-full -translate-y-[200px] duration-[0.4s] bg-[#591f07] text-white"
+          id="lists"
+        >
+          <div class="flex items-center justify-end pt-[20px] pr-[20px]">
+            <svg
+              id="closeMenu"
+              class="text-white"
+              width="25"
+              height="25"
+              viewBox="0 0 15 15"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M12.8536 2.85355C13.0488 2.65829 13.0488 2.34171 12.8536 2.14645C12.6583 1.95118 12.3417 1.95118 12.1464 2.14645L7.5 6.79289L2.85355 2.14645C2.65829 1.95118 2.34171 1.95118 2.14645 2.14645C1.95118 2.34171 1.95118 2.65829 2.14645 2.85355L6.79289 7.5L2.14645 12.1464C1.95118 12.3417 1.95118 12.6583 2.14645 12.8536C2.34171 13.0488 2.65829 13.0488 2.85355 12.8536L7.5 8.20711L12.1464 12.8536C12.3417 13.0488 12.6583 13.0488 12.8536 12.8536C13.0488 12.6583 13.0488 12.3417 12.8536 12.1464L8.20711 7.5L12.8536 2.85355Z"
+                fill="currentColor"
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+              ></path>
+            </svg>
+          </div>
+          <li
+            class="list-none text-white flex flex-col items-center justify-center gap-[10px]"
+          >
+            <ul>
+              <a href="#">Home</a>
+            </ul>
+            <ul>
+              <a href="#">Menu</a>
+            </ul>
+            <ul>
+              <a href="#">Events</a>
+            </ul>
+            <ul>
+              <a href="#">About us</a>
+            </ul>
+          </li>
+        </div>
+      </nav>
+    </header>
+    <!-- main -->
+    <main class="mr-auto ml-auto m-0 p-0 max-w-[1253px]">
+      <!-- hero -->
+      <section
+        class="flex xl:flex-row xl:justify-between xl:items-start flex-col justify-center pt-[20px] items-center"
+      >
+        <!-- info -->
+        <div class="flex flex-col items-center xl:items-start justify-center">
+          <h1
+            class="text-[#FFFFFF] sm:text-[70px] text-[42px] font-[800] pb-[23px]"
+          >
+            The Fastest
+            <span class="hidden sm:inline">
+              <img
+                src="./img/heroTitleLine.svg"
+                class="inline w-[88px] h-[56px]"
+                alt=""
+              />
+            </span>
+            <br />
+            Pizza
+            <span class="inline">
+              <img
+                class="inline w-[34px] h-[60px] sm:w-[48px] sm:h-[84px]"
+                src="./img/heroTitleLIght.svg"
+                alt="img"
+              />
+              Delivery
+            </span>
+          </h1>
+          <p
+            class="text-[#A3A3A3] text-[14px] sm:text-[20px] pr-[20px] pl-[20px]"
+          >
+            We will deliver juicy pizza for your family in 30 <br />
+            minutes, if the courier is late -
+            <span class="text-white"> pizza is free!</span>
+          </p>
+
+          <div>
+            <img src="./img/heroundertitleImg.svg" alt="pizza" />
+          </div>
+          <div class="flex items-center justify-center pt-[32px] p-[20px]">
+            <a
+              class="text-white block border-2 font-medium border-[#FFA631] rounded-[72px] bg-[#FE9C1C] pt-[13px] pb-[13px] pl-[52px] pr-[50px]"
+              href="#"
+              >To order</a
+            >
+            <a
+              class="text-[#FF6939] block pt-[13px] relative right-[22px] font-medium pb-[13px] pl-[35px] rounded-r-[72px] pr-[20px] border-2 border-[#FE9C1C]"
+              href="#"
+              >Pizza-Menu
+            </a>
+          </div>
+        </div>
+        <!-- work with img -->
+        <div class="flex items-center flex-col justify-center">
+          <div
+            class="relative top-[95px] xl:absolute xl:left-[1230px] xl:top-[30px] xl:top-60 sm:top-[170px] sm:left-[180px] left-[100px]"
+          >
+            <img
+              src="./img/miniHeroPizza.svg"
+              alt="img"
+              class="w-[130px] h-[130px] sm:w-[252px] sm:h-[252px] xl:relative top-[10px]"
+            />
+          </div>
+          <div>
+            <img
+              src="./img/pizzahero.svg"
+              alt="img"
+              class="w-[243px] h-[365px] sm:w-[456px] sm:h-[680px]"
+            />
+          </div>
+          <div
+            class="relative bottom-[95px] right-[100px] xl:absolute xl:left-[800px] xl:bottom-0 xl:top-[560px] sm:bottom-[195px] sm:right-[200px]"
+          >
+            <img
+              src="./img/Herofries.svg"
+              alt="img"
+              class="w-[110px] h-[117px] sm:w-[252px] sm:h-[252px]"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- pizza menu  -->
+      <section>
+        <h2
+          class="flex flex-col text-white items-center justify-center font-[800] text-[40px] sm:text-[50px] md:text-[70px]"
+        >
+          Menu
+        </h2>
+        <!-- pizza menu  -->
+        <div class="text-white flex flex-col sm:flex-row items-center pt-[50px] justify-center">
+          <li class="list-none flex items-center gap-5 p-2">
+            <ul class="bg-[#210A01]  hover:bg-linear-to-l  from-[#FF5924] to-[#FFA229] lg:pl-[80px] lg:pr-[80px]
+xl:pl-[80px] xl:pr-[80px] md:pt-[19px] md:pb-[19px] md:pr-[30px] md:pl-[30px]  p-[15px] rounded-[25px]">
+              Show All
+            </ul>
+            <ul class="bg-[#210A01] lg:pl-[80px] lg:pr-[80px]
+xl:pl-[80px] xl:pr-[80px]  hover:bg-linear-to-l  from-[#FF5924] to-[#FFA229]  p-[15px] rounded-[25px] md:pt-[19px] md:pb-[19px] md:pr-[30px] md:pl-[30px] ">
+              Meat
+            </ul>
+            <ul class="bg-[#210A01] hover:bg-linear-to-l  from-[#FF5924] to-[#FFA229]  p-[15px] rounded-[25px] md:pt-[19px] md:pb-[19px] md:pr-[30px] md:pl-[30px] lg:pl-[80px] lg:pr-[80px]
+xl:pl-[80px] xl:pr-[80px]">
+               Vegetarian
+            </ul>
+          </li>
+          <li class="list-none flex flex gap-5 items-center p-2">
+            <ul class="bg-[#210A01] p-[15px]  hover:bg-linear-to-l  from-[#FF5924] to-[#FFA229]  rounded-[25px] md:pt-[19px] md:pb-[19px] md:pr-[30px] md:pl-[30px] xl:pl-[80px] xl:pr-[80px]">See products</ul>
+            <ul class="bg-[#210A01] p-[15px]  hover:bg-linear-to-l  from-[#FF5924] to-[#FFA229]  rounded-[25px] md:pt-[19px] md:pb-[19px] md:pr-[30px] md:pl-[30px] xl:pl-[80px] xl:pr-[80px]">Mushroom</ul>
+          </li>
+        </div>
+
+        <div class="pt-[60px] 2xl:flex-row flex flex-col justify-center items-center gap-[30px]">
+          <!-- first responsive -->
+          <div class="flex flex-col items-center justify-center gap-[80px] min-[730px]:flex-row p-[10px]" > 
+            <!-- italian  -->
+            <div class="w-[297px]  bg-[#210A01] rounded-[30px]">
+               <div class="flex items-center relative justify-center flex-col  text-white">
+                <img class="absolute bottom-[365px]" src="./img/italian.svg" alt="italian">
+                <h2  class="text-[25px] font-medium pt-[120px]">Italian</h2>
+                <p class="text-[#A3A3A3] text-[14px]">Filling: onion, potato, tomato, <br> mushrooms, cheese, olives, meat...</p>
+                <div class="flex items-center pt-[20px] pb-[20px] justify-center gap-[35px]">
+                  <div class="border-2 border-[#A3A3A3] rounded-[100%]"><h2 class="p-[14px]">22</h2></div>
+                  <div class="border-2 border-[#A3A3A3] rounded-[100%]"><h2 class="p-[14px]">28</h2></div>
+                  <div class="border-2 border-[#A3A3A3] rounded-[100%]"><h2 class="p-[14px]">33</h2></div>
+                </div>
+                <div class="border-[#FFA229] border-2 flex items-center justify-center rounded-[85px] flex-col" >
+                  <h2 class="text-[#FFA229] pt-[11px] pl-[50px] pr-[50px] pb-[11px]">+ Ingridients</h2>
+                </div>
+                <div class="flex items-center justify-between gap-[40px]">
+                  <div class="flex items-center ">
+                    <h2 class="text-[#FFFFFF] text-[25px] font-medium" id="italianCost"></h2>
+                    <h2 class="text-[#FFFFFF] text-[25px] font-medium">$</h2>
+                  </div>
+                  <div class="flex items-center justify-center gap-[10px] pt-[20px] pb-[20px]">
+                     <div id="removeItalian" class="border-2 border-white pt-[1px] pb-[2px]  hover:bg-linear-to-l hover:border-transparent  from-[#FF5924] to-[#FFA229] duration-[0.4s] pl-[9px] pr-[9px] rounded-full">-</div>
+                     <div class="text-[#A3A3A3] text-[22px]" id="italianNumber">1</div>
+                     <div class="border-2 border-white pt-[1px] pb-[2px]  hover:bg-linear-to-l hover:border-transparent  from-[#FF5924] to-[#FFA229] duration-[0.4s]  pl-[9px] pr-[9px] rounded-full" id="addItalian">+</div>
+                  </div> 
+                </div>
+                <div class="pb-[20px]">
+                <div class="pt-[15px] pb-[15px] pl-[50px] pr-[50px] rounded-[84px] bg-linear-to-l  from-[#FF5924] to-[#FFA229] duration-[0.4s] ">
+                    <a href="#" class="text-white font-medium text-[18px]">Order Now</a>
+                  </div>
+                  </div>
+               </div>
+            </div>
+             <!-- venecia -->  
+            <div class="w-[297px]  bg-[#210A01] rounded-[30px] ">
+               <div class="flex items-center relative justify-center flex-col  text-white">
+                <img class="absolute bottom-[365px]" src="./img/venecia.svg" alt="italian">
+                <h2  class="text-[25px] font-medium pt-[120px]">Venecia</h2>
+                <p class="text-[#A3A3A3] text-[14px]">Filling: onion, potato, tomato, <br> mushrooms, cheese, olives, meat...</p>
+                <div class="flex items-center pt-[20px] pb-[20px] justify-center gap-[35px]">
+                  <div class="border-2 border-[#A3A3A3] rounded-[100%]"><h2 class="p-[14px]">22</h2></div>
+                  <div class="border-2 border-[#A3A3A3] rounded-[100%]"><h2 class="p-[14px]">28</h2></div>
+                  <div class="border-2 border-[#A3A3A3] rounded-[100%]"><h2 class="p-[14px]">33</h2></div>
+                </div>
+                <div class="border-[#FFA229] border-2 flex items-center justify-center rounded-[85px] flex-col" >
+                  <h2 class="text-[#FFA229] pt-[11px] pl-[50px] pr-[50px] pb-[11px]">+ Ingridients</h2>
+                </div>
+                <div class="flex items-center justify-between gap-[40px]">
+                  <div class="flex items-center ">
+                    <h2 class="text-[#FFFFFF] text-[25px] font-medium" id="veneciaCost"></h2>
+                    <h2 class="text-[#FFFFFF] text-[25px] font-medium">$</h2>
+                  </div>
+                  <div class="flex items-center justify-center gap-[10px] pt-[20px] pb-[20px]">
+                     <div id="removeVenecia" class="border-2 border-white pt-[1px] pb-[2px]  hover:bg-linear-to-l hover:border-transparent  from-[#FF5924] to-[#FFA229] duration-[0.4s] pl-[9px] pr-[9px] rounded-full">-</div>
+                     <div class="text-[#A3A3A3] text-[22px]" id="veneciaNumber">1</div>
+                     <div class="border-2 border-white pt-[1px] pb-[2px]  hover:bg-linear-to-l hover:border-transparent  from-[#FF5924] to-[#FFA229] duration-[0.4s]  pl-[9px] pr-[9px] rounded-full" id="addVenecia">+</div>
+                  </div> 
+                </div>
+                <div class="pb-[20px]">
+                <div class="pt-[15px] pb-[15px] pl-[50px] pr-[50px] rounded-[84px] bg-linear-to-l  from-[#FF5924] to-[#FFA229] duration-[0.4s] ">
+                    <a href="#" class="text-white font-medium text-[18px]">Order Now</a>
+                  </div>
+                  </div>
+               </div>
+            </div>
+
+          </div>
+          <!-- second responsive -->
+         <div class="flex flex-col items-center justify-center gap-[80px] min-[730px]:flex-row p-[10px]" > 
+            <!-- Meat  -->
+            <div class="w-[297px]  bg-[#210A01] rounded-[30px]">
+               <div class="flex items-center relative justify-center flex-col  text-white">
+                <img class="absolute bottom-[365px]" src="./img/meat.svg" alt="italian">
+                <h2  class="text-[25px] font-medium pt-[120px]">Meat</h2>
+                <p class="text-[#A3A3A3] text-[14px]">Filling: onion, potato, tomato, <br> mushrooms, cheese, olives, meat...</p>
+                <div class="flex items-center pt-[20px] pb-[20px] justify-center gap-[35px]">
+                  <div class="border-2 border-[#A3A3A3] rounded-[100%]"><h2 class="p-[14px]">22</h2></div>
+                  <div class="border-2 border-[#A3A3A3] rounded-[100%]"><h2 class="p-[14px]">28</h2></div>
+                  <div class="border-2 border-[#A3A3A3] rounded-[100%]"><h2 class="p-[14px]">33</h2></div>
+                </div>
+                <div class="border-[#FFA229] border-2 flex items-center justify-center rounded-[85px] flex-col" >
+                  <h2 class="text-[#FFA229] pt-[11px] pl-[50px] pr-[50px] pb-[11px]">+ Ingridients</h2>
+                </div>
+                <div class="flex items-center justify-between gap-[40px]">
+                  <div class="flex items-center ">
+                    <h2 class="text-[#FFFFFF] text-[25px] font-medium" id="meatCost"></h2>
+                    <h2 class="text-[#FFFFFF] text-[25px] font-medium">$</h2>
+                  </div>
+                  <div class="flex items-center justify-center gap-[10px] pt-[20px] pb-[20px]">
+                     <div id="removeMeat" class="border-2 border-white pt-[1px] pb-[2px]  hover:bg-linear-to-l hover:border-transparent  from-[#FF5924] to-[#FFA229] duration-[0.4s] pl-[9px] pr-[9px] rounded-full">-</div>
+                     <div class="text-[#A3A3A3] text-[22px]" id="meatNumber">1</div>
+                     <div class="border-2 border-white pt-[1px] pb-[2px]  hover:bg-linear-to-l hover:border-transparent  from-[#FF5924] to-[#FFA229] duration-[0.4s]  pl-[9px] pr-[9px] rounded-full" id="addMeat">+</div>
+                  </div> 
+                </div>
+                <div class="pb-[20px]">
+                <div class="pt-[15px] pb-[15px] pl-[50px] pr-[50px] rounded-[84px] bg-linear-to-l  from-[#FF5924] to-[#FFA229] duration-[0.4s] ">
+                    <a href="#" class="text-white font-medium text-[18px]">Order Now</a>
+                  </div>
+                  </div>
+               </div>
+            </div>
+             <!-- Cheese -->  
+            <div class="w-[297px]  bg-[#210A01] rounded-[30px] ">
+               <div class="flex items-center relative justify-center flex-col  text-white">
+                <img class="absolute bottom-[365px]" src="./img/cheese.svg" alt="italian">
+                <h2  class="text-[25px] font-medium pt-[120px]">Cheese</h2>
+                <p class="text-[#A3A3A3] text-[14px]">Filling: onion, potato, tomato, <br> mushrooms, cheese, olives, meat...</p>
+                <div class="flex items-center pt-[20px] pb-[20px] justify-center gap-[35px]">
+                  <div class="border-2 border-[#A3A3A3] rounded-[100%]"><h2 class="p-[14px]">22</h2></div>
+                  <div class="border-2 border-[#A3A3A3] rounded-[100%]"><h2 class="p-[14px]">28</h2></div>
+                  <div class="border-2 border-[#A3A3A3] rounded-[100%]"><h2 class="p-[14px]">33</h2></div>
+                </div>
+                <div class="border-[#FFA229] border-2 flex items-center justify-center rounded-[85px] flex-col" >
+                  <h2 class="text-[#FFA229] pt-[11px] pl-[50px] pr-[50px] pb-[11px]">+ Ingridients</h2>
+                </div>
+                <div class="flex items-center justify-between gap-[40px]">
+                  <div class="flex items-center ">
+                    <h2 class="text-[#FFFFFF] text-[25px] font-medium" id="cheeseCost"></h2>
+                    <h2 class="text-[#FFFFFF] text-[25px] font-medium">$</h2>
+                  </div>
+                  <div class="flex items-center justify-center gap-[10px] pt-[20px] pb-[20px]">
+                     <div id="removeCheese" class="border-2 border-white pt-[1px] pb-[2px]  hover:bg-linear-to-l hover:border-transparent  from-[#FF5924] to-[#FFA229] duration-[0.4s] pl-[9px] pr-[9px] rounded-full">-</div>
+                     <div class="text-[#A3A3A3] text-[22px]" id="cheeseNumber">1</div>
+                     <div class="border-2 border-white pt-[1px] pb-[2px]  hover:bg-linear-to-l hover:border-transparent  from-[#FF5924] to-[#FFA229] duration-[0.4s]  pl-[9px] pr-[9px] rounded-full" id="addCheese">+</div>
+                  </div> 
+                </div>
+                <div class="pb-[20px]">
+                <div class="pt-[15px] pb-[15px] pl-[50px] pr-[50px] rounded-[84px] bg-linear-to-l  from-[#FF5924] to-[#FFA229] duration-[0.4s] ">
+                    <a href="#" class="text-white font-medium text-[18px]">Order Now</a>
+                  </div>
+                  </div>
+               </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- MOST POPULAR PIZZA -->
+       <section  class="pt-[54px] pb-[54px]">
+        <div class="bg-[url('/img/bgImage.svg')] bg-cover flex items-center justify-center bg-center w-full h-[286px]">
+          <h2 class="font-medium text-[43px] text-white">MOST POPULAR PIZZA</h2>
+        </div>
+       </section>
+
+       <!-- pizza menu 2 -->
+        <section>
+        <div class="pt-[60px] 2xl:flex-row flex flex-col justify-center items-center gap-[30px]">
+          <!-- first responsive -->
+          <div class="flex flex-col items-center justify-center gap-[80px] min-[730px]:flex-row p-[20px]" > 
+            <!-- argentina  -->
+            <div class="w-[297px]  bg-[#210A01] rounded-[30px]">
+               <div class="flex items-center relative justify-center flex-col  text-white">
+                <img class="absolute bottom-[365px]" src="./img/argentina.svg" alt="italian">
+                <h2  class="text-[25px] font-medium pt-[120px]">Argentina</h2>
+                <p class="text-[#A3A3A3] text-[14px]">Filling: onion, potato, tomato, <br> mushrooms, cheese, olives, meat...</p>
+                <div class="flex items-center pt-[20px] pb-[20px] justify-center gap-[35px]">
+                  <div class="border-2 border-[#A3A3A3] rounded-[100%]"><h2 class="p-[14px]">22</h2></div>
+                  <div class="border-2 border-[#A3A3A3] rounded-[100%]"><h2 class="p-[14px]">28</h2></div>
+                  <div class="border-2 border-[#A3A3A3] rounded-[100%]"><h2 class="p-[14px]">33</h2></div>
+                </div>
+                <div class="border-[#FFA229] border-2 flex items-center justify-center rounded-[85px] flex-col" >
+                  <h2 class="text-[#FFA229] pt-[11px] pl-[50px] pr-[50px] pb-[11px]">+ Ingridients</h2>
+                </div>
+                <div class="flex items-center justify-between gap-[40px]">
+                  <div class="flex items-center ">
+                    <h2 class="text-[#FFFFFF] text-[25px] font-medium" id="argentinaCost"></h2>
+                    <h2 class="text-[#FFFFFF] text-[25px] font-medium">$</h2>
+                  </div>
+                  <div class="flex items-center justify-center gap-[10px] pt-[20px] pb-[20px]">
+                     <div id="removeArgentina" class="border-2 border-white pt-[1px] pb-[2px]  hover:bg-linear-to-l hover:border-transparent  from-[#FF5924] to-[#FFA229] duration-[0.4s] pl-[9px] pr-[9px] rounded-full">-</div>
+                     <div class="text-[#A3A3A3] text-[22px]" id="argentinaNumber">1</div>
+                     <div class="border-2 border-white pt-[1px] pb-[2px]  hover:bg-linear-to-l hover:border-transparent  from-[#FF5924] to-[#FFA229] duration-[0.4s]  pl-[9px] pr-[9px] rounded-full" id="addArgentina">+</div>
+                  </div> 
+                </div>
+                <div class="pb-[20px]">
+                <div class="pt-[15px] pb-[15px] pl-[50px] pr-[50px] rounded-[84px] bg-linear-to-l  from-[#FF5924] to-[#FFA229] duration-[0.4s] ">
+                    <a href="#" class="text-white font-medium text-[18px]">Order Now</a>
+                  </div>
+                  </div>
+               </div>
+            </div>
+             <!-- gribnaya -->  
+            <div class="w-[297px]  bg-[#210A01] rounded-[30px] ">
+               <div class="flex items-center relative justify-center flex-col  text-white">
+                <img class="absolute bottom-[365px]" src="./img/gribnaya.svg" alt="italian">
+                <h2  class="text-[25px] font-medium pt-[120px]">Gribnaya</h2>
+                <p class="text-[#A3A3A3] text-[14px]">Filling: onion, potato, tomato, <br> mushrooms, cheese, olives, meat...</p>
+                <div class="flex items-center pt-[20px] pb-[20px] justify-center gap-[35px]">
+                  <div class="border-2 border-[#A3A3A3] rounded-[100%]"><h2 class="p-[14px]">22</h2></div>
+                  <div class="border-2 border-[#A3A3A3] rounded-[100%]"><h2 class="p-[14px]">28</h2></div>
+                  <div class="border-2 border-[#A3A3A3] rounded-[100%]"><h2 class="p-[14px]">33</h2></div>
+                </div>
+                <div class="border-[#FFA229] border-2 flex items-center justify-center rounded-[85px] flex-col" >
+                  <h2 class="text-[#FFA229] pt-[11px] pl-[50px] pr-[50px] pb-[11px]">+ Ingridients</h2>
+                </div>
+                <div class="flex items-center justify-between gap-[40px]">
+                  <div class="flex items-center ">
+                    <h2 class="text-[#FFFFFF] text-[25px] font-medium" id="gribnayaCost"></h2>
+                    <h2 class="text-[#FFFFFF] text-[25px] font-medium">$</h2>
+                  </div>
+                  <div class="flex items-center justify-center gap-[10px] pt-[20px] pb-[20px]">
+                     <div id="removeGribnaya" class="border-2 border-white pt-[1px] pb-[2px]  hover:bg-linear-to-l hover:border-transparent  from-[#FF5924] to-[#FFA229] duration-[0.4s] pl-[9px] pr-[9px] rounded-full">-</div>
+                     <div class="text-[#A3A3A3] text-[22px]" id="gribnayaNumber">1</div>
+                     <div class="border-2 border-white pt-[1px] pb-[2px]  hover:bg-linear-to-l hover:border-transparent  from-[#FF5924] to-[#FFA229] duration-[0.4s]  pl-[9px] pr-[9px] rounded-full" id="addGribnaya">+</div>
+                  </div> 
+                </div>
+                <div class="pb-[20px]">
+                <div class="pt-[15px] pb-[15px] pl-[50px] pr-[50px] rounded-[84px] bg-linear-to-l  from-[#FF5924] to-[#FFA229] duration-[0.4s] ">
+                    <a href="#" class="text-white font-medium text-[18px]">Order Now</a>
+                  </div>
+                  </div>
+               </div>
+            </div>
+
+          </div>
+          <!-- second responsive -->
+         <div class="flex flex-col items-center justify-center gap-[80px] min-[730px]:flex-row p-[20px]" > 
+            <!-- Tomato  -->
+            <div class="w-[297px]  bg-[#210A01] rounded-[30px]">
+               <div class="flex items-center relative justify-center flex-col  text-white">
+                <img class="absolute bottom-[365px]" src="./img/tomato.svg" alt="italian">
+                <h2  class="text-[25px] font-medium pt-[120px]">Tomato</h2>
+                <p class="text-[#A3A3A3] text-[14px]">Filling: onion, potato, tomato, <br> mushrooms, cheese, olives, meat...</p>
+                <div class="flex items-center pt-[20px] pb-[20px] justify-center gap-[35px]">
+                  <div class="border-2 border-[#A3A3A3] rounded-[100%]"><h2 class="p-[14px]">22</h2></div>
+                  <div class="border-2 border-[#A3A3A3] rounded-[100%]"><h2 class="p-[14px]">28</h2></div>
+                  <div class="border-2 border-[#A3A3A3] rounded-[100%]"><h2 class="p-[14px]">33</h2></div>
+                </div>
+                <div class="border-[#FFA229] border-2 flex items-center justify-center rounded-[85px] flex-col" >
+                  <h2 class="text-[#FFA229] pt-[11px] pl-[50px] pr-[50px] pb-[11px]">+ Ingridients</h2>
+                </div>
+                <div class="flex items-center justify-between gap-[40px]">
+                  <div class="flex items-center ">
+                    <h2 class="text-[#FFFFFF] text-[25px] font-medium" id="tomatoCost"></h2>
+                    <h2 class="text-[#FFFFFF] text-[25px] font-medium">$</h2>
+                  </div>
+                  <div class="flex items-center justify-center gap-[10px] pt-[20px] pb-[20px]">
+                     <div id="removeTomato" class="border-2 border-white pt-[1px] pb-[2px]  hover:bg-linear-to-l hover:border-transparent  from-[#FF5924] to-[#FFA229] duration-[0.4s] pl-[9px] pr-[9px] rounded-full">-</div>
+                     <div class="text-[#A3A3A3] text-[22px]" id="tomatoNumber">1</div>
+                     <div class="border-2 border-white pt-[1px] pb-[2px]  hover:bg-linear-to-l hover:border-transparent  from-[#FF5924] to-[#FFA229] duration-[0.4s]  pl-[9px] pr-[9px] rounded-full" id="addTomato">+</div>
+                  </div> 
+                </div>
+                <div class="pb-[20px]">
+                <div class="pt-[15px] pb-[15px] pl-[50px] pr-[50px] rounded-[84px] bg-linear-to-l  from-[#FF5924] to-[#FFA229] duration-[0.4s] ">
+                    <a href="#" class="text-white font-medium text-[18px]">Order Now</a>
+                  </div>
+                  </div>
+               </div>
+            </div>
+             <!-- italian2 -->  
+            <div class="w-[297px]  bg-[#210A01] rounded-[30px] ">
+               <div class="flex items-center relative justify-center flex-col  text-white">
+                <img class="absolute bottom-[365px]" src="./img/italian2.svg" alt="italian">
+                <h2  class="text-[25px] font-medium pt-[120px]">Italian x2</h2>
+                <p class="text-[#A3A3A3] text-[14px]">Filling: onion, potato, tomato, <br> mushrooms, cheese, olives, meat...</p>
+                <div class="flex items-center pt-[20px] pb-[20px] justify-center gap-[35px]">
+                  <div class="border-2 border-[#A3A3A3] rounded-[100%]"><h2 class="p-[14px]">22</h2></div>
+                  <div class="border-2 border-[#A3A3A3] rounded-[100%]"><h2 class="p-[14px]">28</h2></div>
+                  <div class="border-2 border-[#A3A3A3] rounded-[100%]"><h2 class="p-[14px]">33</h2></div>
+                </div>
+                <div class="border-[#FFA229] border-2 flex items-center justify-center rounded-[85px] flex-col" >
+                  <h2 class="text-[#FFA229] pt-[11px] pl-[50px] pr-[50px] pb-[11px]">+ Ingridients</h2>
+                </div>
+                <div class="flex items-center justify-between gap-[40px]">
+                  <div class="flex items-center ">
+                    <h2 class="text-[#FFFFFF] text-[25px] font-medium" id="italian2Cost"></h2>
+                    <h2 class="text-[#FFFFFF] text-[25px] font-medium">$</h2>
+                  </div>
+                  <div class="flex items-center justify-center gap-[10px] pt-[20px] pb-[20px]">
+                     <div id="removeItalian2" class="border-2 border-white pt-[1px] pb-[2px]  hover:bg-linear-to-l hover:border-transparent  from-[#FF5924] to-[#FFA229] duration-[0.4s] pl-[9px] pr-[9px] rounded-full">-</div>
+                     <div class="text-[#A3A3A3] text-[22px]" id="italian2Number">1</div>
+                     <div class="border-2 border-white pt-[1px] pb-[2px]  hover:bg-linear-to-l hover:border-transparent  from-[#FF5924] to-[#FFA229] duration-[0.4s]  pl-[9px] pr-[9px] rounded-full" id="addItalian2">+</div>
+                  </div> 
+                </div>
+                <div class="pb-[20px]">
+                <div class="pt-[15px] pb-[15px] pl-[50px] pr-[50px] rounded-[84px] bg-linear-to-l  from-[#FF5924] to-[#FFA229] duration-[0.4s] ">
+                    <a href="#" class="text-white font-medium text-[18px]">Order Now</a>
+                  </div>
+                  </div>
+               </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Event -->
+       <section class="pt-[100px] relative">
+        <!-- 1pizza -->
+        <div class="flex flex-col  items-center xl:flex-row  justify-center xl:justify-between gap-[40px]">
+          <div class="min-[810px]:flex-row flex flex-col gap-[20px] xl:justify-between">
+            <div class="bg-[url('/img/1div.svg')] w-[337px] h-[260px] sm:w-[367px] flex flex-col justify-center items-start">
+              <div class="pl-[25px] flex flex-col justify-center gap-[50px]">
+              <h2 class="text-white text-[25px] font-medium ">HOW WE <br> COOKING</h2>
+              <div class="bg-linear-to-l  from-[#FF5924] to-[#FFA229] rounded-[30px] ">
+                <a href="#" class="pl-[80px] pr-[80px] pt-[16px] pb-[16px] text-white font-medium ">More</a>
+              </div>
+              </div>
+            </div>
+            <div class="bg-[url('/img/1div2.svg')] w-[337px] h-[260px]  sm:w-[396px] flex flex-col justify-center items-start">
+              <div class="pl-[25px] flex flex-col justify-center gap-[50px]">
+              <h2 class="text-white text-[25px] font-medium ">OUR BLOG</h2>
+              <div class="bg-linear-to-l  from-[#FF5924] to-[#FFA229] rounded-[30px] ">
+                <a href="#" class="pl-[80px] pr-[80px] pt-[16px] pb-[16px] text-white font-medium ">More</a>
+              </div>
+              </div>
+            </div>
+          </div>
+          <div class="p-2">
+            <h2 class="text-[#FFFFFF] text-[70px] font-extrabold">Events</h2>
+            <p class="text-[#A3A3A3] text-[19px]">There are regular events in our pizzeria that will <br> allow you to eat delicious food for a lower price!</p>
+          </div>
+        </div>
+        <!-- 2pizza -->
+        <div class="pt-[20px] gap-[20px] xl:flex-row flex items-center justify-center flex-col">
+          <div class="bg-[url(/img/2div.svg)] w-[350px] h-[260px] sm:w-[614px] rounded-[30px] bg-cover bg-center flex flex-col items-start justify-center">
+              <div class="pl-[25px] flex flex-col justify-center gap-[50px]">
+              <h2 class="text-white text-[25px] font-medium ">TWO PIZZA <br> FOR 1 PRICE</h2>
+              <div class="bg-linear-to-l  from-[#FF5924] to-[#FFA229] rounded-[30px] ">
+                <a href="#" class="pl-[80px] pr-[80px] pt-[16px] pb-[16px] text-white font-medium ">More</a>
+              </div>
+            </div>
+          </div>
+          <div class="bg-[url(/img/2div2.svg)]  w-[350px] h-[260px] sm:w-[614px] flex flex-col rounded-[30px] items-start justify-center ">
+           <div class="pl-[25px] flex flex-col justify-center gap-[50px]">
+              <h2 class="text-white text-[25px] font-medium ">KITCHEN <br> TOUR</h2>
+              <div class="bg-linear-to-l  from-[#FF5924] to-[#FFA229] rounded-[30px] ">
+                <a href="#" class="pl-[80px] pr-[80px] pt-[16px] pb-[16px] text-white font-medium ">More</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <!-- 3pizza -->
+         <div class="flex flex-col gap-[20px] items-center justify-center xl:flex-row pt-[20px]">
+
+         <div class="flex items-center gap-[20px]  justify-center flex-col lg:flex-row">
+           <div class="bg-[url(/img/3div.svg)] w-[350px] h-[260px] sm:w-[400px] flex items-start flex-col justify-center" >
+                  <div class="pl-[25px] flex flex-col justify-center gap-[50px]">
+               <h2 class="text-white text-[25px] font-medium ">FREE COFFEE <br> FOR 3 PIZZA</h2>
+               <div class="bg-linear-to-l  from-[#FF5924] to-[#FFA229] rounded-[30px] ">
+                 <a href="#" class="pl-[80px] pr-[80px] pt-[16px] pb-[16px] text-white font-medium ">More</a>
+               </div>
+             </div>
+           </div>
+           <div class="bg-[url(/img/3div2.svg)] w-[350px] h-[260px] sm:w-[400px] flex items-start flex-col justify-center" >
+                  <div class="pl-[25px] flex flex-col justify-center gap-[50px]">
+               <h2 class="text-white text-[25px] font-medium ">OUR <br> INSTAGRAM</h2>
+               <div class="bg-linear-to-l  from-[#FF5924] to-[#FFA229] rounded-[30px] ">
+                 <a href="#" class="pl-[80px] pr-[80px] pt-[16px] pb-[16px] text-white font-medium ">More</a>
+               </div>
+             </div>
+           </div>
+         </div> 
+          <div class="bg-[url(/img/3div3.svg)] w-[350px] h-[260px] sm:w-[400px] flex items-start flex-col justify-center" >
+                 <div class="pl-[25px] flex flex-col justify-center gap-[50px]">
+              <h2 class="text-white text-[25px] font-medium ">WHERE ARE <br> YOU CHOOSE <br> US?</h2>
+              <div class="bg-linear-to-l  from-[#FF5924] to-[#FFA229] rounded-[30px] ">
+                <a href="#" class="pl-[80px] pr-[80px] pt-[16px] pb-[16px] text-white font-medium ">More</a>
+              </div>
+            </div>
+          </div>
+         
+         </div>
+       </section>
+
+       <!-- about us  -->
+        <section class="pt-[40px] p-4 2xl:flex-row flex flex-col justify-center items-center">
+          <div class="flex flex-col items-center justify-center">
+            <h3 class="text-white font-extrabold text-[70px]">About us</h3>
+            <p class="text-[14px] sm:text-[20px] text-[#A3A3A3]">In just a couple of years, we have opened 6 outlets <br>
+               in different cities: Kazan, Chelyabinsk, Ufa, Samara, <br>
+                Izhevsk, and in the future we plan to develop the <br>
+                 network in other major cities of Russia.
+            </p>
+            <img src="./img/aboutusPizzas.svg" alt="">
+            <p class="text-[14px] sm:text-[20px] text-[#A3A3A3]">
+              The kitchen of each point is at least: 400-500 <br>
+               sq. m. meters, hundreds of employees, smoothly <br>
+               performing work in order to receive / prepare / <br>
+               form / deliver customer orders on time.
+            </p>
+          </div>
+
+          <div class="hidden 2xl:flex">
+            <img src="./img/heroTitleLine.svg" alt="line">
+          </div>
+
+          <div class="relative">
+            <img src="./img/latestPizza.svg" alt="pizzz">
+            <img class="absolute xl:flex  hidden bottom-[510px] left-[500px] w-[236px] h-[236px]" src="./img/miniHeroPizza.svg" alt="pizza">
+            <img class="absolute xl:flex hidden top-[480px] right-[480px] w-[236px] h-[236px]" src="./img/Herofries.svg" alt="pizza">
+          </div>
+        </section>
+    </main>
+
+    <!-- footer -->
+    <footer class="bg-linear-to-l from-[#170A00] to-[#170A00]">
+      <div class="flex flex-col items-center gap-[20px] justify-center p-[15px] md:flex-row md:justify-between md:gap-[84px]">
+        <img src="./img/pizzashop.svg" class="flex items-center justify-center" alt="">
+        <div class=" flex items-start justify-center gap-[44px]">
+          <ul> 
+            <li><a href="#" class="text-[#A3A3A3] text-[20px]">Home</a></li>
+            <li><a href="#" class="text-[#515151] text-[16px]">To Order</a></li>
+            <li><a href="#" class="text-[#515151] text-[16px]">About us</a></li>
+            <li><a href="#" class="text-[#515151] text-[16px]">Events</a></li>
+            <li><a href="#" class="text-[#515151] text-[16px]">Menu</a></li>
+          </ul>
+          <ul> 
+            <li><a href="#" class="text-[#A3A3A3] text-[20px]">Events</a></li>
+            <li><a href="#" class="text-[#515151] text-[16px]">3 Pizza 1 Free Coffee</a></li>
+            <li><a href="#" class="text-[#515151] text-[16px]">2 Pizza for 1 Price</a></li>
+            <li><a href="#" class="text-[#515151] text-[16px]">Kitchen Tour</a></li>
+          </ul>
+        </div>
+        <div class="flex items-start justify-center gap-[84px]">
+          <ul> 
+            <li><a href="#" class="text-[#A3A3A3] text-[20px]">Menu</a></li>
+            <li><a href="#" class="text-[#515151] text-[16px]">Show All</a></li>
+            <li><a href="#" class="text-[#515151] text-[16px]">Seaproducts</a></li>
+            <li><a href="#" class="text-[#515151] text-[16px]">Vegan</a></li>
+            <li><a href="#" class="text-[#515151] text-[16px]">Meat</a></li>
+          </ul>
+          <ul> 
+            <li><a href="#" class="text-[#A3A3A3] text-[20px]">About Us</a></li>
+            <li><a href="#" class="text-[#515151] text-[16px]">Our History</a></li>
+            <li><a href="#" class="text-[#515151] text-[16px]">Why We?</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="flex items-center justify-between">
+          <div class="flex text-[#FF612E] items-center text-[20px]">+7 (937) 333-55-33</div>
+      </div>
+    </footer>
+
+    <script src="./js/app.js"></script>
+  </body>
+</html>
